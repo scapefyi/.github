@@ -1,0 +1,3 @@
+## scapefyi
+
+scapefyi is a social video game progression platform concept. Ethos to be developed...
